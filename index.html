@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -30,7 +30,13 @@ figure{background:#fff;padding:8px;border:1px solid #d5e0d4}figure img{height:22
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
 .give{background:var(--sun);padding:2rem;border-radius:6px}
 footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflow-wrap:anywhere}
-.person{max-width:260px;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border:8px solid #fff;margin-bottom:1rem}
+.person{max-width:260px;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border:8px solid #fff;margin-bottom:1rem}
+.member-photo{width:76px;height:88px;object-fit:cover;object-position:center 25%;border:3px solid #fff;border-radius:6px;flex-shrink:0}
+.member-cell{display:flex;align-items:center;gap:.85rem}
+.hero{background:linear-gradient(100deg,rgba(9,52,33,.94),rgba(21,82,56,.75)),url('images/seva.jpeg') center 40%/cover}
+.quote{background:#155238;color:#fff;border-radius:18px;padding:2rem;border-left:10px solid var(--sun)}
+.quote p{font:1.4rem/1.6 "Rozha One",serif}
+.quote cite{display:block;margin-top:1rem;color:var(--sun);font-style:normal;font-weight:600}
 </style>
 </head>
 <body>
@@ -40,31 +46,38 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflo
 <div><img src="images/logo.jpeg" alt="Sukhen Welfare Society logo" style="width:170px;border-radius:50%;border:0;rotate:0deg;margin-bottom:1rem">
 <h1>सुखेन वेलफेयर सोसाइटी</h1>
 <p><strong>Together for a Better Tomorrow</strong></p>
-<p>Sukhen Welfare Society is a registered non-government organization working in Bihar, India. Established in the year 2007. Sukhen Welfare Society works in the area of Animal Husbandry, Dairying &amp; Fisheries, Animal Welfare, Art &amp; Culture, Biotechnology, Dalit Welfare, Disaster Management, Eco tourism, Education &amp; Literacy, Environment and natural resource management, Health &amp; Nutrition, HIV/AIDS, Panchayati Raj, Rural Development &amp; Poverty Alleviation, Sports, Urban Development &amp; Poverty Alleviation, Vocational Training, Water and Sanitation, Womens Development &amp; Empowerment, Youth Affairs, etc. The organization works towards the promotion of sustainable development.</p>
+<p>Sukhen Welfare Society is a registered non-government organization working in Bihar, India. Established in 2007, it promotes sustainable development across education, health, women's empowerment, rural and urban development, environment, disaster management, animal welfare, and vocational training.</p>
 <a class="btn" href="#donate">Support our work</a></div>
 <img src="images/camp.jpeg" alt="Free health check-up camp for middle school students">
 </div></header>
 
 <main class="w">
+<section id="message"><h2>Secretary’s message</h2>
+<blockquote class="quote">
+<p>“Every small act of kindness brings us one step closer to a better world.”</p>
+<cite>Raju Pandey, Secretary</cite>
+</blockquote>
+</section>
+
 <section id="about"><h2>Our leadership</h2><div class="grid">
 <div><img class="person" src="images/president.jpeg" alt="Mr. Kameshwar Tiwari, President"><h3>Mr. Kameshwar Tiwari</h3><p>President</p><p>Village Chotki Chenari, Sheosagar, Rohtas, Bihar 821111</p></div>
-<div><img class="person" src="images/secretary.jpeg" alt="Dr. Raju Pandey, Secretary"><h3>Dr. Raju Pandey</h3><p>Secretary</p><p>443, Samne Ghat, Hari Om Nagar, Lanka, Bhagwanpur, Varanasi, Uttar Pradesh 221005</p><p><a href="tel:+919450013710">+91 94500 13710</a><br><a href="mailto:swsociety.pandey@gmail.com">swsociety.pandey@gmail.com</a></p></div>
-<div><h3>Shri Kumar Rajesh</h3><p>Treasurer</p><p>Ward No. 13, Mohalla Chawar Takiya, Sasaram, Rohtas, Bihar 821115</p></div>
+<div><img class="person" src="images/secretary.jpeg" alt="Mr. Raju Pandey, Secretary"><h3>Mr. Raju Pandey</h3><p>Secretary</p><p>443, Samne Ghat, Hari Om Nagar, Lanka, Bhagwanpur, Varanasi, Uttar Pradesh 221005</p><p><a href="tel:+919450013710">+91 94500 13710</a><br><a href="mailto:swsociety.pandey@gmail.com">swsociety.pandey@gmail.com</a></p></div>
+<div><img class="person" src="images/rajesh.jpeg" alt="Shri Kumar Rajesh, Treasurer"><h3>Shri Kumar Rajesh</h3><p>Treasurer</p><p>Ward No. 13, Mohalla Chawar Takiya, Sasaram, Rohtas, Bihar 821115</p></div>
 </div></section>
 
 <section id="members"><h2>Committee members</h2><table>
 <tr><th>Name</th><th>Position</th></tr>
-<tr><td>Umesh Sharma<br><small>443, Samne Ghat, Hari Om Nagar, Lanka, Bhagwanpur, Varanasi, Uttar Pradesh 221005</small></td><td>Member</td></tr>
-<tr><td>Shri Shrikant Choubey<br><small>Harihar, Dihra, Kochas, Rohtas, Bihar 821112</small></td><td>Member</td></tr>
-<tr><td>Smt. Anita Pandey<br><small>443, Samne Ghat, Hari Om Nagar, Lanka, Bhagwanpur, Varanasi, Uttar Pradesh 221005</small></td><td>Member</td></tr>
-<tr><td>Shri Ramesh Kumar Pandey<br><small>Basantpur, Dehi, Rohtas, Bihar 821113</small></td><td>Member</td></tr>
+<tr><td><div class="member-cell"><img class="member-photo" src="images/umesh.jpeg" alt="Umesh Sharma"><div>Umesh Sharma<br><small>443, Samne Ghat, Hari Om Nagar, Lanka, Bhagwanpur, Varanasi, Uttar Pradesh 221005</small></div></div></td><td>Member</td></tr>
+<tr><td><div class="member-cell"><img class="member-photo" src="images/srikant.jpeg" alt="Shri Shrikant Choubey"><div>Shri Shrikant Choubey<br><small>Harihar, Dihra, Kochas, Rohtas, Bihar 821112</small></div></div></td><td>Member</td></tr>
+<tr><td><div class="member-cell"><img class="member-photo" src="images/anita.jpeg" alt="Smt. Anita Pandey"><div>Smt. Anita Pandey<br><small>443, Samne Ghat, Hari Om Nagar, Lanka, Bhagwanpur, Varanasi, Uttar Pradesh 221005</small></div></div></td><td>Member</td></tr>
+<tr><td><div class="member-cell"><img class="member-photo" src="images/ramesh.jpeg" alt="Shri Ramesh Kumar Pandey"><div>Shri Ramesh Kumar Pandey<br><small>Basantpur Rohtas, Dehi, Bihar 821113</small></div></div></td><td>Member</td></tr>
 </table></section>
 
 <section id="work"><h2>Our programmes</h2><div class="grid">
 <article><h3>Education: Sahaj Siksha</h3><p>Regular centres offering another path to children who cannot attend primary school, including working children and girls caring for siblings.</p></article>
 <article><h3>Environment</h3><p>Plantation, free plant distribution with the District Plantation Board, and awareness about tree cutting and water and noise pollution.</p></article>
-<article><h3>Health and family welfare</h3><p>Awareness camps on maternal and child health, immunisation and family planning.</p></article>
-<article><h3>Women’s empowerment</h3><p>Workshops, a women’s helpline and self-help groups. Five new groups were formed in 2022–23.</p></article>
+<article><h3>Health and family welfare</h3><p>Awareness camps on maternal and child health, immunisation and family planning to educate the people of the observance of small family norms.</p></article>
+<article><h3>Women’s empowerment</h3><p>Our women empowerment program helps women to becpome confident, skilled and independent through training, education and awarness.</p></article>
 <article><h3>Rural development</h3><p>Work on education, health, nutrition, environment, agriculture and livelihoods for rural women and men.</p></article>
 </div></section>
 
@@ -90,9 +103,9 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflo
 
 <footer><div class="w grid">
 <div><strong>Registered office</strong><p>Village Maladahan, P.O. Sikrour, Via Chenari, District Rohtas, Bihar 821104</p></div>
-<div><strong>Leadership</strong><p>President: Mr. Kameshwar Tiwari<br>Secretary: Dr. Raju Pandey<br>Treasurer: Shri Kumar Rajesh</p></div>
+<div><strong>Leadership</strong><p>President: Mr. Kameshwar Tiwari<br>Secretary: Mr. Raju Pandey<br>Treasurer: Shri Kumar Rajesh</p></div>
 <div><strong>Contact</strong><p><a href="https://www.facebook.com/share/151frqWLPyw/" target="_blank" rel="noopener">Follow us on Facebook</a><br><a href="tel:+919450013710">+91 94500 13710</a><br><a href="mailto:swsociety.pandey@gmail.com">swsociety.pandey@gmail.com</a></p></div>
-<div><strong>Registration</strong><p>Registration no. 544<br>NGO Darpan ID: BR/2018/0196610</p></div>
+<div><strong>Registration</strong><p>Registration no. 544/2007-08<br>NGO Darpan ID: BR/2018/0196610</p></div>
 </div></footer>
 </body>
 </html>
