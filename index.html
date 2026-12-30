@@ -1,4 +1,5 @@
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -21,7 +22,7 @@ nav a{text-decoration:none;margin-right:1rem}
 .hero{background:var(--leaf);color:#fff;padding:3rem 0}
 .hero .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:2rem;align-items:center}
 .hero img{border:8px solid #fff;border-bottom-width:28px;rotate:1.5deg}
-.btn{display:inline-block;background:var(--sun);color:var(--ink);padding:.6rem 1.3rem;border-radius:4px;font-weight:600;text-decoration:none;margin-top:1.3rem}
+.btn{display:inline-block;background:var(--sun);color:var(--ink);padding:.6rem 1.3rem;border-radius:4px;font-weight:600;text-decoration:none;margin-top:1.3rem;border:0;cursor:pointer;font-family:inherit;font-size:1rem}
 section{padding-top:3.5rem;padding-bottom:1rem;scroll-margin-top:4rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.5rem 2.5rem}
 article{border-top:5px solid var(--rani);padding-top:.7rem}article:nth-child(even){border-color:var(--sun)}
@@ -30,6 +31,10 @@ th{background:var(--leaf);color:#fff}
 figure{background:#fff;padding:8px;border:1px solid #d5e0d4}figure img{height:170px;object-fit:cover;object-position:top center;display:block}figcaption{padding-top:.5rem .75rem}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
 .give{background:var(--sun);padding:2rem;border-radius:6px}
+.donate-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.75rem}
+.donate-actions .btn{margin-top:0;background:#155238;color:#fff}
+.qr-panel{margin-top:1rem;padding:1rem;border:1px solid rgba(0,0,0,.15);border-radius:10px;max-width:300px;background:#fff}
+.qr-panel img{width:100%;height:auto;border-radius:6px}
 footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflow-wrap:anywhere}
 .person{max-width:260px;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border:8px solid #fff;margin-bottom:1rem}
 .member-photo{width:76px;height:88px;object-fit:cover;object-position:center 25%;border:3px solid #fff;border-radius:6px;flex-shrink:0}
@@ -65,7 +70,7 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflo
 <div><img class="person" src="images/president.jpeg" alt="Mr. Kameshwar Tiwari, President"><h3>Mr. Kameshwar Tiwari</h3><p>President</p><p>Village Chotki Chenari, Sheosagar, Rohtas, Bihar 821111</p></div>
 <div><img class="person" src="images/secretary.jpeg" alt="Mr. Raju Pandey, Secretary"><h3>Mr. Raju Pandey</h3><p>Secretary</p><p>443, Samne Ghat, Hari Om Nagar, Lanka, Bhagwanpur, Varanasi, Uttar Pradesh 221005</p><p><a href="tel:+919450013710">+91 94500 13710</a><br><a href="mailto:swsociety.pandey@gmail.com">swsociety.pandey@gmail.com</a></p></div>
 <div><img class="person" src="images/rajesh.jpeg" alt="Shri Kumar Rajesh, Treasurer"><h3>Shri Kumar Rajesh</h3><p>Treasurer</p><p>Ward No. 13, Mohalla Chawar Takiya, Sasaram, Rohtas, Bihar 821115</p></div>
-</section>
+</div></section>
 
 <section id="members"><h2>Committee members</h2><table>
 <tr><th>Name</th><th>Position</th></tr>
@@ -90,18 +95,30 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflo
 <figure><img src="images/gathering.jpeg" alt="Village gathering with women" loading="lazy"><figcaption>Village gathering with women</figcaption></figure>
 <figure><img src="images/workshop.jpeg" alt="NABARD workshop for small and marginal farmers" loading="lazy"><figcaption>NABARD workshop for small and marginal farmers</figcaption></figure>
 <figure><img src="images/programme.jpeg" alt="Programme at Primary School, Chotki Chenari" loading="lazy"><figcaption>Programme at Primary School, Chotki Chenari</figcaption></figure>
-<figure><img src="images/camp.jpeg" alt="Free health check-up camp for middle school students" loading="lazy"><figcaption>Free health check-up camp for middle school students"</figcaption></figure>
+<figure><img src="images/camp.jpeg" alt="Free health check-up camp for middle school students" loading="lazy"><figcaption>Free health check-up camp for middle school students</figcaption></figure>
 </div></section>
 
 <section id="video"><h2>Watch our work</h2><video controls playsinline preload="metadata" poster="images/poster.jpeg" src="video/video.mp4" style="display:block;width:100%;max-width:360px"></video><p>A distribution drive in the community.</p></section>
 
-<section id="donate"><div class="give"><h2>Donate</h2><div class="grid">
-<div><img src="images/qr.jpeg" alt="UPI QR code of Sukhen Welfare Society" style="max-width:320px"></div>
-<div style="overflow-wrap:anywhere"><p>Scan the code with any UPI app, or send a bank transfer.</p>
+<section id="donate"><div class="give"><h2>Donate</h2>
+<div style="overflow-wrap:anywhere">
+<p>Scan the QR code with any UPI app, or send a bank transfer.</p>
 <p><strong>Account name:</strong> Sukhen Welfare Society<br><strong>Account no.:</strong> 20970619528<br><strong>IFSC:</strong> IDIB000S589<br><strong>Bank:</strong> Indian Bank, Sasaram, Rohtas<br><strong>UPI ID:</strong> 8318115020vpa@indianbnk</p>
-<a class="btn" style="background:#155238;color:#fff" href="upi://pay?pa=8318115020vpa@indianbnk&pn=Sukhen%20Welfare%20Society&cu=INR">Pay with a UPI app (on phone)</a>
-<p>We accept donations from Indian bank accounts through this page. For a receipt, email your payment reference to <a href="mailto:swsociety.pandey@gmail.com?subject=Donation%20receipt">swsociety.pandey@gmail.com</a>.</p></div>
-</div></div></section>
+
+<div class="donate-actions">
+  <button type="button" class="btn" id="qrToggleBtn" aria-expanded="false" aria-controls="qrPanel">Show QR Code</button>
+  <a class="btn" href="images/qr.jpeg" download="Sukhen-Welfare-QR.jpeg">Download QR</a>
+  <a class="btn" href="https://forms.gle/a2c6HC7kSqadHTD26" target="_blank" rel="noopener noreferrer">Submit UTR for Receipt</a>
+</div>
+
+<div id="qrPanel" class="qr-panel" hidden>
+  <img src="images/qr.jpeg" alt="Sukhen Welfare Society UPI QR Code">
+  <p>Dusre phone se scan karein ya QR download karke UPI app ke scan option se payment karein.</p>
+</div>
+
+<p style="margin-top:1rem">We accept donations from Indian bank accounts through this page. After payment, submit your UTR/details using the button above for a receipt, or email <a href="mailto:swsociety.pandey@gmail.com?subject=Donation%20receipt">swsociety.pandey@gmail.com</a>.</p>
+</div>
+</div></section>
 </main>
 
 <footer><div class="w grid">
@@ -110,5 +127,20 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflo
 <div><strong>Contact</strong><p><a href="https://www.facebook.com/share/151frqWLPyw/" target="_blank" rel="noopener">Follow us on Facebook</a><br><a href="tel:+919450013710">+91 94500 13710</a><br><a href="mailto:swsociety.pandey@gmail.com">swsociety.pandey@gmail.com</a></p></div>
 <div><strong>Registration</strong><p>Registration no. 544/2007-08<br>NGO Darpan ID: BR/2018/0196610</p></div>
 </div></footer>
+
+<script>
+(() => {
+  const btn = document.getElementById("qrToggleBtn");
+  const panel = document.getElementById("qrPanel");
+  if (!btn || !panel) return;
+  btn.addEventListener("click", () => {
+    const isOpen = !panel.hidden;
+    panel.hidden = isOpen;
+    btn.setAttribute("aria-expanded", String(!isOpen));
+    btn.textContent = isOpen ? "Show QR Code" : "Hide QR Code";
+    if (!isOpen) panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+})();
+</script>
 </body>
 </html>
