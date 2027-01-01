@@ -34,18 +34,25 @@ figure{background:#fff;padding:8px;border:1px solid #d5e0d4}figure img{height:17
 .donate-actions .btn{margin-top:0;background:#155238;color:#fff}
 .qr-panel{margin-top:1rem;padding:1rem;border:1px solid rgba(0,0,0,.15);border-radius:10px;max-width:300px;background:#fff}
 .qr-panel img{width:100%;height:auto;border-radius:6px}
+.about-box{background:#fff;border:1px solid #d5e0d4;border-left:8px solid var(--leaf);border-radius:8px;padding:1.75rem}
+.about-box p+p{margin-top:.85rem}
+.mv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:.5rem}
+.mv-card{background:#fff;border:1px solid #d5e0d4;border-top:6px solid var(--leaf);border-radius:8px;padding:1.5rem}
+.mv-card:nth-child(even){border-top-color:var(--rani)}
+.mv-card h3{font-family:"Rozha One",serif;font-weight:400;font-size:1.7rem;color:var(--leaf);margin-bottom:.6rem}
 footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflow-wrap:anywhere}
 .person{max-width:260px;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border:8px solid #fff;margin-bottom:1rem}
 .member-photo{width:76px;height:88px;object-fit:cover;object-position:center 25%;border:3px solid #fff;border-radius:6px;flex-shrink:0}
 .member-cell{display:flex;align-items:center;gap:.85rem}
 .hero{background:linear-gradient(100deg,rgba(9,52,33,.94),rgba(21,82,56,.75)),url('images/seva.jpeg') center 40%/cover}
 .quote{background:#155238;color:#fff;border-radius:18px;padding:2rem;border-left:10px solid var(--sun)}
-.quote p{font:1.4rem/1.6 "Rozha One",serif}
-.quote cite{display:block;margin-top:1rem;color:var(--sun);font-style:normal;font-weight:600}
+.quote p{font:1.15rem/1.75 Mukta,sans-serif}
+.quote p+p{margin-top:.9rem}
+.quote cite{display:block;margin-top:1.2rem;color:var(--sun);font-style:normal;font-weight:600;font-size:1.1rem}
 </style>
 </head>
 <body>
-<nav><div class="w"><strong style="display:flex;align-items:center;gap:.5rem"><img src="images/logo.jpeg" alt="" style="width:48px;border-radius:50%">Sukhen Welfare Society</strong><span><a href="#work">Programmes</a><a href="#photos">Photos</a><a href="#donate">Donate</a></span></div></nav>
+<nav><div class="w"><strong style="display:flex;align-items:center;gap:.5rem"><img src="images/logo.jpeg" alt="" style="width:48px;border-radius:50%">Sukhen Welfare Society</strong><span><a href="#about-us">About</a><a href="#work">Programmes</a><a href="#photos">Photos</a><a href="#donate">Donate</a></span></div></nav>
 
 <header class="hero"><div class="w">
 <div><img src="images/logo.jpeg" alt="Sukhen Welfare Society logo" style="width:170px;border-radius:50%;border:0;rotate:0deg;margin-bottom:1rem">
@@ -58,10 +65,35 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflo
 </div></header>
 
 <main class="w">
+<section id="about-us"><h2>About Sukhen Welfare Society</h2>
+  <div class="about-box">
+    <p>Our organization is committed to serving society through meaningful social work, community support, awareness programs, and public welfare activities.</p>
+    <p>We work to bring people together, support needy communities, and create positive change through transparent and responsible initiatives.</p>
+    <p>Our focus areas include education, health, social awareness, relief work, environmental responsibility, and community development.</p>
+    <p>We believe that small efforts, when joined together, can create a lasting impact for society.</p>
+  </div>
+</section>
+
+<section id="mission-vision"><h2>Mission &amp; Vision</h2>
+  <div class="mv-grid">
+    <div class="mv-card">
+      <h3>Our Mission</h3>
+      <p>Our mission is to serve society with transparency, compassion, and dedication by supporting education, health, social welfare, environment, and community development activities.</p>
+    </div>
+    <div class="mv-card">
+      <h3>Our Vision</h3>
+      <p>Our vision is to build an empowered, inclusive, and responsible society where every person gets dignity, opportunity, and support to live a better life.</p>
+    </div>
+  </div>
+</section>
+
 <section id="message"><h2>Secretary’s message</h2>
 <blockquote class="quote">
-<p>“Every small act of kindness brings us one step closer to a better world.”</p>
-<cite>Raju Pandey, Secretary</cite>
+<p>Dear friends and supporters,</p>
+<p>It is my privilege to welcome you to our organization. Our mission is to work for society with dedication, honesty, and compassion.</p>
+<p>We believe that every person can contribute to positive change. With the support of our members, donors, volunteers, and well-wishers, we continue to serve communities and support meaningful causes.</p>
+<p>I invite you to join hands with us and become a part of this journey of service, responsibility, and social development.</p>
+<cite>— Raju Pandey, Secretary</cite>
 </blockquote>
 </section>
 
@@ -83,7 +115,7 @@ footer{background:var(--ink);color:#fff;padding:2.5rem 0;margin-top:3rem;overflo
 <article><h3>Education: Sahaj Siksha</h3><p>Regular centres offering another path to children who cannot attend primary school, including working children and girls caring for siblings.</p></article>
 <article><h3>Environment</h3><p>Plantation, free plant distribution with the District Plantation Board, and awareness about tree cutting and water and noise pollution.</p></article>
 <article><h3>Health and family welfare</h3><p>Awareness camps on maternal and child health, immunisation and family planning to educate the people of the observance of small family norms.</p></article>
-<article><h3>Women’s empowerment</h3><p>Our women empowerment program helps women to becpome confident, skilled and independent through training, education and awarness.</p></article>
+<article><h3>Women’s empowerment</h3><p>Our women empowerment program helps women to become confident, skilled and independent through training, education and awareness.</p></article>
 <article><h3>Rural development</h3><p>Work on education, health, nutrition, environment, agriculture and livelihoods for rural women and men.</p></article>
 </div></section>
 
